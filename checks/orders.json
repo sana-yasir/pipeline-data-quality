@@ -1,0 +1,59 @@
+{
+  "dataset": "silver.orders",
+  "row_count_history": [
+    1180,
+    1210,
+    1195,
+    1240,
+    1175,
+    1220,
+    1205
+  ],
+  "checks": [
+    {
+      "type": "freshness",
+      "column": "order_ts",
+      "max_lag_hours": 6
+    },
+    {
+      "type": "volume",
+      "min_rows": 100,
+      "warn_deviation": 0.3,
+      "fail_deviation": 0.6
+    },
+    {
+      "type": "null_rate",
+      "column": "customer_id",
+      "max_null_rate": 0.0
+    },
+    {
+      "type": "null_rate",
+      "column": "channel",
+      "max_null_rate": 0.05
+    },
+    {
+      "type": "uniqueness",
+      "columns": [
+        "order_id"
+      ]
+    },
+    {
+      "type": "accepted_values",
+      "column": "status",
+      "values": [
+        "placed",
+        "paid",
+        "shipped",
+        "delivered",
+        "cancelled",
+        "refunded"
+      ]
+    },
+    {
+      "type": "referential",
+      "column": "customer_id",
+      "reference": "customers",
+      "max_orphans": 0
+    }
+  ]
+}
