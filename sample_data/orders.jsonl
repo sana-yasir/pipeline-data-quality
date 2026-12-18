@@ -1,0 +1,6 @@
+{"order_id": "o-1", "customer_id": "c-1", "order_ts": "2026-11-04T08:00:00Z", "status": "paid", "channel": "web"}
+{"order_id": "o-2", "customer_id": "c-2", "order_ts": "2026-11-04T09:30:00Z", "status": "shipped", "channel": "web"}
+{"order_id": "o-2", "customer_id": "c-2", "order_ts": "2026-11-04T09:30:00Z", "status": "shipped", "channel": "web"}
+{"order_id": "o-3", "customer_id": null, "order_ts": "2026-11-04T10:05:00Z", "status": "paid", "channel": "mobile"}
+{"order_id": "o-4", "customer_id": "c-99", "order_ts": "2026-11-04T11:20:00Z", "status": "on_hold", "channel": null}
+{"order_id": "o-5", "customer_id": "c-3", "order_ts": "2026-11-04T12:00:00Z", "status": "delivered", "channel": "web"}
